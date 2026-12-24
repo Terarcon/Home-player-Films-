@@ -1,0 +1,13 @@
+{
+  "version": 1,
+  "films": [
+    {
+      "id": "castle-1896",
+      "title": "Замок дьявола",
+      "meta": "1896 · 3 мин · Немое кино",
+      "source": "Internet Archive",
+      "credit": "Фильм Жоржа Мельеса",
+      "video": "https://archive.org/download/The_Haunted_Castle_1896/The_Haunted_Castle_1896_512kb.mp4"
+    }
+  ]
+}
