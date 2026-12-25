@@ -9,6 +9,15 @@
       "source": "Internet Archive",
       "credit": "Фильм Жоржа Мельеса",
       "video": "https://archive.org/download/The_Haunted_Castle_1896/The_Haunted_Castle_1896_512kb.mp4"
+    },
+    {
+      "tmdbId": 969681,
+      "id": "tmdb-969681",
+      "video": "https://api.datavex.ws/embed/movie/90039",
+      "title": "Человек-паук: Новый день",
+      "meta": "2026 год 2ч 25мин фантастика, боевик и приключения",
+      "source": "lordfilm",
+      "image": "https://www.themoviedb.org/t/p/w1280/gNBiOPEbEPGPTfTIyGDvNQ50m0V.jpg"
     }
   ]
 }
